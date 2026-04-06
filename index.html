@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title>Character Counter</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-color: lavenderblush;
+  font-family: Arial, Helvetica, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh
+        }
+
+#container {
+  text-align: center;
+  padding: 20px;
+
+  width: 90%;
+  max-width: 400px;
+
+  border: 2px solid black;
+  border-radius: 20px;
+  background-color: palevioletred;
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+
+  transition: transform 0.3s;
+}
+
+#container:hover {
+  transform: translateY(-5px);
+}
+input {
+  width: 70%;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid black;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+
+
+ </style>
+    </head>
+<body>
+    <div id="container">
+        <h1>Character Counter</h1>
+        <input type="text" id="counter">
+        <p>Symbols: <span id="number">0</span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
